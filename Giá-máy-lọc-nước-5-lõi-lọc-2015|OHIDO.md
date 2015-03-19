@@ -1,3 +1,4 @@
+link tài liệu: [http://www.slideshare.net/truongohido/gi-my-lc-nc-5-li-cng-ngh-ro](http://www.slideshare.net/truongohido/gi-my-lc-nc-5-li-cng-ngh-ro)
 Máy lọc nước đã trở thành một sản phẩm được sử dụng phổ biến và rộng rãi hiện nay. Không chỉ được dùng trong gia đình mà ngay cả các cơ quan, công sở, doanh nghiệp, nhà hàng cũng đều được trang bị máy lọc nước. Máy lọc nước vừa có tác dụng cung cấp nguồn nước sạch, bảo vệ sức khỏe, vừa mang lại hiệu quả cao, tiết kiệm chi phí. Đặc biệt, đa số các quán cafe đều rất ưa chuộng sản phẩm máy lọc nước công nghệ RO bởi khả năng lọc nước hoàn toàn tinh khiết, giúp các loại đồ uống như trà, cafe, sinh tố luôn thơm ngon mà không bị mất đi hương vị đặc trưng.
 Sinh tố, cafe ngon hơn khi có máy lọc nước
 Máy lọc nước cung cấp nguồn nước tinh khiết giúp giữ nguyên hương vị thơm ngon đặc trưng cho các loại sinh tố, trà, cafe
