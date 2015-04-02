@@ -1,4 +1,4 @@
-Nguồn chi tiết: [máy lọc nước công nghệ mới](https://twitter.com/truongohido/status/582731338458906625)
+Nguồn chi tiết: [máy lọc nước công nghệ mới](http://ohido.vn/Desktop.aspx/Chi-tiet/khach-hang-hoi/May-loc-nuoc-cong-nghe-moi-nhat-cua-Ohido-la-loai-nao/)
 
 Máy lọc nước RO Ohido T8080 8 cấp lọc được coi là dòng máy cao cấp của Ohido hiện nay. Sản phẩm hay sử dụng trong các gia đình có nhiều thế hệ như ông bà, cha mẹ và con cái nhờ được gia tăng những lợi ích phù hợp cho mọi lứa tuổi. Nguồn nước sau khi lọc, tất cả những chất độc hại đã bị loại bỏ, trở thành nước hoàn toàn tinh khiết, sau đó được bổ sung thêm các chức năng như tạo khoáng chất tự nhiên, cân bằng pH và làm giàu oxy trong nước. Chiếc máy lọc nước không còn đơn thuần là một thiết bị cung cấp nước sạch thông thường mà còn tốt cho sức khỏe của người cao tuổi và sự phát triển của trẻ nhỏ.
 
